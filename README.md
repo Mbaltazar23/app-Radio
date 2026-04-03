@@ -161,7 +161,7 @@ src/constants/app.constants.ts
 
 ### Para desarrollo local en la misma red
 ```ts
-export const API_BASE_URL = 'http://192.168.1.50:8000';
+export const API_BASE_URL = 'http://ip-del-equipo:8000';
 ```
 
 ### Para emulador Android
@@ -210,12 +210,12 @@ Luego:
 npm install -g eas-cli
 ```
 
-### Iniciar sesión
+### Iniciar sesión (requiere tener cuenta en expo.dev)
 ```bash
 eas login
 ```
 
-### Configurar EAS en el proyecto
+### Configurar EAS en el proyecto (sigue los pasos y despues pedira si quiere solo para android, ios o ambos)
 ```bash
 eas build:configure
 ```
