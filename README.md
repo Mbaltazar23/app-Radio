@@ -1,18 +1,18 @@
-# ?? Radio Admin App + API
+# 📻 Radio Admin App + API
 
-## ?? Descripci�n
+## 🚀 Descripción
 
 App React Native (Expo) para radio streaming con:
-- Reproducci�n de radio en vivo con controles de lock screen
-- Autenticaci�n de usuarios (admin/editor)
+- Reproducción de radio en vivo con controles de lock screen
+- Autenticación de usuarios (admin/editor)
 - Panel admin para crear usuarios
 - Cambio de imagen de fondo personalizable
-- Men� lateral deslizante
-- Formularios con navegaci�n autom�tica de teclado
+- Menú lateral deslizante
+- Formularios con navegación automática de teclado
 
-API Node.js/Express/MySQL para gesti�n de usuarios y autenticaci�n JWT.
+API Node.js/Express/MySQL para gestión de usuarios y autenticación JWT.
 
-## ?? Requisitos
+## 📋 Requisitos
 
 ### Frontend (React Native)
 ```
@@ -28,7 +28,7 @@ MySQL 8.0+
 npm 9+
 ```
 
-## ??? Instalaci�n
+## 🛠️ Instalación
 
 ### 1. Backend API
 
@@ -70,7 +70,7 @@ npx expo install
 npx expo start
 ```
 
-## ?? Configuraci�n .env (Backend)
+## ⚙️ Configuración .env (Backend)
 
 ```env
 # Puerto
@@ -87,11 +87,11 @@ DB_PASSWORD=
 JWT_SECRET=tu_clave_super_secreta_aqui_123456789
 JWT_EXPIRES_IN=7d
 
-# CORS (producci�n)
+# CORS (producción)
 CORS_ORIGIN=https://tu-dominio.com
 ```
 
-## ??? Estructura Base de Datos
+## 🗄️ Estructura Base de Datos
 
 ```sql
 -- Crear base
@@ -114,14 +114,14 @@ INSERT INTO users (name, username, password, role) VALUES
 ('Administrador', 'admin', '$2a$10$...', 'admin');
 ```
 
-## ?? Endpoints API
+## 🌐 Endpoints API
 
-| M�todo | Endpoint | Autenticaci�n | Descripci�n |
+| Método | Endpoint | Autenticación | Descripción |
 |--------|----------|---------------|-------------|
 | `POST` | `/login` | No | Login usuario |
-| `POST` | `/logout` | S� | Logout |
-| `GET` | `/me` | S� | Usuario actual |
-| `POST` | `/users` | S� (admin) | Crear usuario |
+| `POST` | `/logout` | Sí | Logout |
+| `GET` | `/me` | Sí | Usuario actual |
+| `POST` | `/users` | Sí (admin) | Crear usuario |
 
 **Login request:**
 ```json
@@ -144,18 +144,18 @@ INSERT INTO users (name, username, password, role) VALUES
 }
 ```
 
-## ?? Configuraci�n Frontend
+## 📱 Configuración Frontend
 
 ### Desarrollo local
 ```ts
 // app.constants.ts
-export const API_BASE_URL = 'http://ip-local-maquina:8000';
+export const API_BASE_URL = 'http://ip-local:8000';
 ```
 
-### Producci�n (hosting)
+### Producción (hosting)
 ```ts
 // app.constants.ts
-export const API_BASE_URL = 'https://tu-dominio-o-subdominio/api';
+export const API_BASE_URL = 'https://tu-dominio-subdominio/api';
 ```
 
 ### app.json (Android teclado)
@@ -169,20 +169,20 @@ export const API_BASE_URL = 'https://tu-dominio-o-subdominio/api';
 }
 ```
 
-## ?? Despliegue cPanel (Hosting)
+## 🚀 Despliegue cPanel (Hosting)
 
 ### Backend API
 ```
 1. Subir archivos a /home/usuario/nodeapps/api-radio/
 2. Setup Node.js App:
    - Node version: 18 o 20 (NO 12)
-   - Startup file: app.js (ra�z)
+   - Startup file: app.js (raíz)
    - Application URL: /api
 3. Run NPM Install
 4. Restart app
 ```
 
-**app.js ra�z (obligatorio para cPanel):**
+**app.js raíz (obligatorio para cPanel):**
 ```js
 const app = require('./src/app');
 module.exports = app;
@@ -194,32 +194,32 @@ eas build:configure
 eas build -p android --profile preview
 ```
 
-## ?? Estructura Archivos
+## 📂 Estructura Archivos
 
 ```
 radio-admin-app/
-+-- src/
-�   +-- components/
-�   +-- screens/
-�   +-- hooks/
-�   +-- services/
-�   +-- styles/
-�   +-- constants/
-+-- app.json
-+-- package.json
+├── src/
+│   ├── components/
+│   ├── screens/
+│   ├── hooks/
+│   ├── services/
+│   ├── styles/
+│   └── constants/
+├── app.json
+└── package.json
 
 radio-admin-api/
-+-- app.js (ra�z para cPanel)
-+-- package.json
-+-- src/
-    +-- app.js (Express)
-    +-- server.js (local)
-    +-- routes/
-    +-- config/
-    +-- controllers/
+├── app.js (raíz para cPanel)
+├── package.json
+└── src/
+    ├── app.js (Express)
+    ├── server.js (local)
+    ├── routes/
+    ├── config/
+    └── controllers/
 ```
 
-## ?? Comandos �tiles
+## 🔧 Comandos Útiles
 
 ```bash
 # Backend
@@ -233,10 +233,10 @@ npx expo start --clear # Limpiar cache
 eas build -p android # Build APK
 
 # cPanel
-# Setup Node.js App ? Node 18+ ? app.js ? Restart
+# Setup Node.js App → Node 18+ → app.js → Restart
 ```
 
-## ?? Radio Stream
+## 🎵 Radio Stream
 
 **URL configurada:**
 ```
@@ -247,39 +247,39 @@ https://ssl.aloncast.com:1665/;
 - `setAudioModeAsync({ shouldPlayInBackground: true })`
 - `player.setActiveForLockScreen(true, metadata)`
 
-## ?? Troubleshooting
+## 🐛 Troubleshooting
 
 ### Backend cPanel "It works!"
 ```
-? Startup file = app.js (ra�z)
-? Node version = 18+
-? Run NPM Install ejecutado
-? Restart app
+✅ Startup file = app.js (raíz)
+✅ Node version = 18+
+✅ Run NPM Install ejecutado
+✅ Restart app
 ```
 
 ### Frontend AsyncStorage "null/undefined"
 ```
-? storageService.setItem() valida valores antes de guardar
-? API responde token v�lido
+✅ storageService.setItem() valida valores antes de guardar
+✅ API responde token válido
 ```
 
 ### Network Request Failed
 ```
-? Local: http://TU_IP_LAN:8000
-? Emulador: http://10.0.2.2:8000
-? Hosting: https://gtpropiedades.com/api
+✅ Local: http://TU_IP_LAN:8000
+✅ Emulador: http://10.0.2.2:8000
+✅ Hosting: https://gtpropiedades.com/api
 ```
 
 ### Teclado no scrollea
 ```
-? react-native-keyboard-aware-scroll-view instalado
-? app.json android.softwareKeyboardLayoutMode = "pan"
+✅ react-native-keyboard-aware-scroll-view instalado
+✅ app.json android.softwareKeyboardLayoutMode = "pan"
 ```
 
-## ?? Licencia
+## 📄 Licencia
 
 MIT License - uso libre para fines educativos y comerciales.
 
 ***
 
-**�Listo para clonar y usar!**
+**¡Listo para clonar y usar!** 🚀
