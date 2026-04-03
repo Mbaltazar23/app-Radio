@@ -28,7 +28,7 @@ MySQL 8.0+
 npm 9+
 ```
 
-## 🛠️ Instalación
+## 🛠�?Instalación
 
 ### 1. Backend API
 
@@ -91,7 +91,7 @@ JWT_EXPIRES_IN=7d
 CORS_ORIGIN=https://tu-dominio.com
 ```
 
-## 🗄️ Estructura Base de Datos
+## 🗄�?Estructura Base de Datos
 
 ```sql
 -- Crear base
@@ -155,7 +155,7 @@ export const API_BASE_URL = 'http://192.168.1.50:8000';
 ### Producción (hosting)
 ```ts
 // app.constants.ts
-export const API_BASE_URL = 'https://gtpropiedades.com/api';
+export const API_BASE_URL = 'https://url-dominio-o-subdominio/api';
 ```
 
 ### app.json (Android teclado)
@@ -199,12 +199,12 @@ eas build -p android --profile preview
 ```
 radio-admin-app/
 ├── src/
-│   ├── components/
-│   ├── screens/
-│   ├── hooks/
-│   ├── services/
-│   ├── styles/
-│   └── constants/
+�?  ├── components/
+�?  ├── screens/
+�?  ├── hooks/
+�?  ├── services/
+�?  ├── styles/
+�?  └── constants/
 ├── app.json
 └── package.json
 
@@ -233,7 +233,7 @@ npx expo start --clear # Limpiar cache
 eas build -p android # Build APK
 
 # cPanel
-# Setup Node.js App → Node 18+ → app.js → Restart
+# Setup Node.js App �?Node 18+ �?app.js �?Restart
 ```
 
 ## 🎵 Radio Stream
@@ -251,29 +251,29 @@ https://ssl.aloncast.com:1665/;
 
 ### Backend cPanel "It works!"
 ```
-✅ Startup file = app.js (raíz)
-✅ Node version = 18+
-✅ Run NPM Install ejecutado
-✅ Restart app
+�?Startup file = app.js (raíz)
+�?Node version = 18+
+�?Run NPM Install ejecutado
+�?Restart app
 ```
 
 ### Frontend AsyncStorage "null/undefined"
 ```
-✅ storageService.setItem() valida valores antes de guardar
-✅ API responde token válido
+�?storageService.setItem() valida valores antes de guardar
+�?API responde token válido
 ```
 
 ### Network Request Failed
 ```
-✅ Local: http://TU_IP_LAN:8000
-✅ Emulador: http://10.0.2.2:8000
-✅ Hosting: https://gtpropiedades.com/api
+�?Local: http://TU_IP_LAN:8000
+�?Emulador: http://10.0.2.2:8000
+�?Hosting: https://gtpropiedades.com/api
 ```
 
 ### Teclado no scrollea
 ```
-✅ react-native-keyboard-aware-scroll-view instalado
-✅ app.json android.softwareKeyboardLayoutMode = "pan"
+�?react-native-keyboard-aware-scroll-view instalado
+�?app.json android.softwareKeyboardLayoutMode = "pan"
 ```
 
 ## 📄 Licencia
