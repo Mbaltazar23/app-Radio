@@ -1,0 +1,15 @@
+export const colors = {
+  white: '#FFFFFF',
+  black: '#000000',
+  primary: '#0EA5E9',
+  secondaryText: '#F3F4F6',
+  darkText: '#111827',
+  border: 'rgba(255,255,255,0.25)',
+  divider: 'rgba(255,255,255,0.30)',
+  overlay: 'rgba(0,0,0,0.45)',
+  glass: 'rgba(255,255,255,0.16)',
+  modalBackdrop: 'rgba(0,0,0,0.72)',
+  inputBorder: '#D1D5DB',
+  dropdownBg: '#FFFFFF',
+  danger: '#DC2626',
+};
